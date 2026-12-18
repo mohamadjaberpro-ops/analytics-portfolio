@@ -1,0 +1,9 @@
+Four dimensions of data quality
+
+Completeness: Are important fields populated, or are there missing (NULL) values?
+
+Uniqueness: Are records unique, or do we have unintended duplicates?
+
+Validity: Do values follow reasonable rules and constraints? For example, prices should be positive and ages should be realistic.
+
+Consistency: Do related fields agree with each other? For example, an item should not have a shipping date earlier than its creation date.
